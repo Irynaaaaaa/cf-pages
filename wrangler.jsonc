@@ -1,5 +1,5 @@
 {
-	"name": "my-app",
+	"name": "cf-pages",
 	"compatibility_date": "2026-04-22",
 	"assets": {
 	  "directory": "./dist"
